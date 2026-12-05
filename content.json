@@ -1,0 +1,284 @@
+{
+ "courses": [
+  {
+   "group": "Exam Coaching",
+   "name": "IELTS Coaching",
+   "target": "Band 7+",
+   "duration": "30–75 days",
+   "fee": "₹18,000",
+   "tag": "Visa-Oriented Training"
+  },
+  {
+   "group": "Exam Coaching",
+   "name": "PTE Coaching",
+   "target": "Score 65+",
+   "duration": "30–60 days",
+   "fee": "₹15,000",
+   "tag": "AI-Based Tests"
+  },
+  {
+   "group": "Exam Coaching",
+   "name": "TOEFL Coaching",
+   "target": "Score 90+",
+   "duration": "30–60 days",
+   "fee": "₹18,000",
+   "tag": "University-Oriented Prep"
+  },
+  {
+   "group": "Exam Coaching",
+   "name": "OET Coaching",
+   "target": "Grade B+",
+   "duration": "30–60 days",
+   "fee": "₹18,000",
+   "tag": "Medical Focus (Healthcare)"
+  },
+  {
+   "group": "Exam Coaching",
+   "name": "CELPIP Coaching",
+   "target": "CLB 9+",
+   "duration": "30–60 days",
+   "fee": "₹15,000",
+   "tag": "Canada PR Focus"
+  },
+  {
+   "group": "University & Germany",
+   "name": "GRE Coaching",
+   "target": "320+",
+   "duration": "2–4 months",
+   "fee": "₹28,000",
+   "tag": "Graduate Admissions Focus"
+  },
+  {
+   "group": "University & Germany",
+   "name": "SAT Coaching",
+   "target": "1300+",
+   "duration": "2–4 months",
+   "fee": "₹25,000",
+   "tag": "College Admissions Focus"
+  },
+  {
+   "group": "University & Germany",
+   "name": "ACT Coaching",
+   "target": "Score 30+",
+   "duration": "2–4 months",
+   "fee": "₹25,000",
+   "tag": "US & Canada Focus"
+  },
+  {
+   "group": "University & Germany",
+   "name": "CUET Coaching",
+   "target": "Top Percentile",
+   "duration": "3–6 months",
+   "fee": "₹20,000",
+   "tag": "Top Central University Focus"
+  },
+  {
+   "group": "University & Germany",
+   "name": "dMAT for Masters",
+   "target": "Digital Master Test",
+   "duration": "Flexible Prep",
+   "fee": "Fees on Request",
+   "tag": "Germany Mandatory APS Test"
+  },
+  {
+   "group": "Nursing & Specialized",
+   "name": "NCLEX-RN Coaching",
+   "target": "RN Licensure",
+   "duration": "3–5 months",
+   "fee": "₹28,000",
+   "tag": "NGN Focus (USA, Canada, Australia)"
+  },
+  {
+   "group": "Nursing & Specialized",
+   "name": "DHA Exam Coaching",
+   "target": "Dubai License",
+   "duration": "2–3 months",
+   "fee": "₹18,000",
+   "tag": "Dubai Health Authority"
+  },
+  {
+   "group": "Nursing & Specialized",
+   "name": "HAAD (DOH) Coaching",
+   "target": "Abu Dhabi License",
+   "duration": "2–3 months",
+   "fee": "₹18,500",
+   "tag": "Department of Health Abu Dhabi"
+  },
+  {
+   "group": "Nursing & Specialized",
+   "name": "OSCE Exam Coaching",
+   "target": "NMC Part 2",
+   "duration": "15–30 days",
+   "fee": "₹35,000",
+   "tag": "Hands-on Practical Training (UK)"
+  },
+  {
+   "group": "Nursing & Specialized",
+   "name": "CBT Exam Coaching",
+   "target": "Max Speed & Accuracy",
+   "duration": "1–2 months",
+   "fee": "₹12,000",
+   "tag": "Real-Time Test Simulations (UK)"
+  },
+  {
+   "group": "Nursing & Specialized",
+   "name": "NAATI CCL Coaching",
+   "target": "5 PR Points",
+   "duration": "4–6 weeks",
+   "fee": "₹15,000",
+   "tag": "Australian PR Points Booster"
+  },
+  {
+   "group": "Language Courses",
+   "name": "Spoken English Courses",
+   "target": "Spoken fluency",
+   "duration": "1–3 months",
+   "fee": "₹8,000",
+   "tag": "Confidence & Fluency"
+  },
+  {
+   "group": "Language Courses",
+   "name": "German Language Courses",
+   "target": "CEFR levels",
+   "duration": "2–4 months (level-wise)",
+   "fee": "₹15,000",
+   "tag": "CEFR Level Training"
+  },
+  {
+   "group": "Language Courses",
+   "name": "French Language Mastery",
+   "target": "DELF/TEF B2",
+   "duration": "4–6 months",
+   "fee": "₹25,000",
+   "tag": "CEFR Aligned Curriculum"
+  },
+  {
+   "group": "Language Courses",
+   "name": "Spanish Language Mastery",
+   "target": "DELE B2",
+   "duration": "4–6 months",
+   "fee": "₹22,000",
+   "tag": "DELE Exam Aligned"
+  },
+  {
+   "group": "Language Courses",
+   "name": "Arabic Language Mastery",
+   "target": "B2 Proficiency",
+   "duration": "4–6 months",
+   "fee": "₹28,000",
+   "tag": "MSA & Khaleeji Focus"
+  },
+  {
+   "group": "Language Courses",
+   "name": "Chinese (Mandarin) Mastery",
+   "target": "HSK Level 4",
+   "duration": "6–8 months",
+   "fee": "₹35,000",
+   "tag": "HSK Certified Curriculum"
+  },
+  {
+   "group": "Language Courses",
+   "name": "Japanese Language Mastery",
+   "target": "JLPT N3",
+   "duration": "6–12 months",
+   "fee": "₹40,000",
+   "tag": "JLPT N5–N3 Certified"
+  },
+  {
+   "group": "Nursing & Specialized",
+   "name": "Aviation Training Program",
+   "target": "Airline roles",
+   "duration": "3–6 months",
+   "fee": "Fees on Request",
+   "tag": "Cabin Crew & Ground Staff"
+  }
+ ],
+ "branches": [
+  {
+   "name": "Laxmi Nagar, Delhi",
+   "badge": "DL",
+   "address": "Block DA-10, 2nd Floor, Shakarpur Main Rd, Near Metro Pillar 55, Laxmi Nagar, Delhi 110092",
+   "phone": "918750172786",
+   "image": "https://essencepoint.in/images/branches/laxmi-nagar.webp"
+  },
+  {
+   "name": "Noida Sector 15",
+   "badge": "S15",
+   "address": "3rd Floor, Horam Complex, Near Union Bank, Naya Bans, Sector 15, Noida 201301",
+   "phone": "919717072786",
+   "image": "https://essencepoint.in/images/branches/sector-15.webp"
+  },
+  {
+   "name": "Noida Sector 62",
+   "badge": "S62",
+   "address": "B23, Basement, Gauravdeep Heights, Near Fortis Hospital, Sector 62, Noida 201301",
+   "phone": "919953072786",
+   "image": "https://essencepoint.in/images/branches/sector-62.webp"
+  },
+  {
+   "name": "Noida Extension",
+   "badge": "EXT",
+   "address": "Office No-675, Floor No 23, Grand Tham, Noida Extension, Uttar Pradesh 201308",
+   "phone": "917289919786",
+   "image": "https://essencepoint.in/images/branches/noida-ext.webp"
+  }
+ ],
+ "reviews": [
+  {
+   "name": "Pranjal Kaushik",
+   "text": "The TOEFL prep here was quite helpful. The instructors at Laxmi Nagar break down the concepts well, & I felt much more confident tackling the exam. Appreciated the focused approach.",
+   "image": "https://essencepoint.in/images/avatar/review-user-1.jpg",
+   "source": ""
+  },
+  {
+   "name": "Reena Kataria",
+   "text": "I highly recommend Essence Point for enhancing my language skills as well as they also assist me to clear my IELTS. By profession, I am a nurse, and I want to be more confident.",
+   "image": "https://essencepoint.in/images/avatar/review-user-2.jpg",
+   "source": ""
+  }
+ ],
+ "settings": {
+  "whatsapp": "919953072786",
+  "phone": "918750172786",
+  "email": "essencepointnoida@gmail.com",
+  "webhook": "",
+  "notice": ""
+ },
+ "awards": [
+  {
+   "image": "",
+   "badge": "BC",
+   "year": "2020 · British Council",
+   "title": "British Council Recognition",
+   "text": "Official recognition presented to Essence Point by Mr. Rajesh Taneja, 2020."
+  },
+  {
+   "image": "https://essencepoint.in/images/about/award-3.webp",
+   "badge": "LL",
+   "year": "International Recognition",
+   "title": "International Partner Certificate",
+   "text": "Presented to Essence Point by Mr. Lendvai Laszlo."
+  },
+  {
+   "image": "https://essencepoint.in/images/about/award-4.webp",
+   "badge": "PTE",
+   "year": "Partner Award · Pearson PTE",
+   "title": "Pearson PTE Partner",
+   "text": "Honoured by Mr. Noel for excellence in test prep."
+  },
+  {
+   "image": "https://essencepoint.in/images/about/award-2.webp",
+   "badge": "2023",
+   "year": "2023 · Asia’s Leadership Awards",
+   "title": "Excellence in Education & Leadership",
+   "text": "Certificate presented by Mrs. Jaya Prada at ITC Hotel, New Delhi."
+  },
+  {
+   "image": "https://essencepoint.in/images/about/award-1.webp",
+   "badge": "PB",
+   "year": "2023 · Pride Bharat Awards",
+   "title": "Certificate of Achievement",
+   "text": "Presented to Essence Point by Mrs. Juhi Chawla."
+  }
+ ]
+}
